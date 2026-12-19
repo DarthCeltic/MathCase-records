@@ -12,6 +12,7 @@ The MathCase software and its public documentation are in the
 
 | Bundle | What it shows | Status | Caveats | Replay |
 | --- | --- | --- | --- | --- |
+| [`lean-kernel-14576-regression`](bundles/lean-kernel-14576-regression/) | Regression test: Lean's kernel rejects the reproducer from a closed soundness issue (14576) on 4.33.1 and 4.35.0-rc2 | Replays (4.33.1 in a container) | No positive control: no pre-fix toolchain is held, so it does not show the test would have caught the bug; reproducer fetched from the public issue, not copied | `python replay.py IMAGE` in the bundle folder |
 
 ## Verify a bundle
 
