@@ -1,0 +1,41 @@
+name: Report a replay
+description: Tell us whether a bundle's replay command reproduced its recorded output.
+title: "Replay report · "
+body:
+  - type: input
+    id: bundle
+    attributes:
+      label: Which bundle and commit did you replay?
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Platform and tool versions
+      description: Operating system, Python or other tool versions, and the exact command you ran.
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: What happened?
+      options:
+        - The output matched the record.
+        - The output differed.
+        - The command did not run.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Output, hashes and elapsed time
+      description: The exit code, the hashes you computed, and any difference you saw.
+    validations:
+      required: false
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Use of this report
+      options:
+        - label: I offer the text of this report under CC BY 4.0, so that it can be published with attribution to me.
+          required: true

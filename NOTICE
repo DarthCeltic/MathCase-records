@@ -1,0 +1,13 @@
+MathCase records notice
+
+Copyright 2026 DarthCeltic (Ryan).
+
+This repository holds the records behind MathCase results: write-ups, manifests, saved outputs, certificates and replay commands.
+
+Licences
+- Code, scripts and Lean files: Apache License, Version 2.0 (LICENSE).
+- Records and write-ups (the text of RECORD.md files, tables, figures and other authored prose): Creative Commons Attribution 4.0 International (LICENSE-CC-BY-4.0).
+- Third-party material keeps its own terms. It is never relicensed here, and each bundle's RECORD.md lists it by name, source and terms. Where a bundle ships third-party source unchanged, the original licence text travels with it.
+- Problem statements, datasets, papers and dependencies may carry separate terms. These licences do not replace or broaden them.
+
+Large binary files (for example proof logs) are not stored in Git. A bundle that depends on them names each file and its SHA-256 and says where the file is attached.

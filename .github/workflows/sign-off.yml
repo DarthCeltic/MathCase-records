@@ -1,0 +1,46 @@
+name: Sign-off
+
+# Runs on pull requests only, with a read-only token, and never checks out the
+# change under review. The checker is read from the base commit through the API;
+# the commits are read through the API too.
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  sign-off:
+    # A pull request from the repository owner needs no sign-off.
+    if: github.event.pull_request.user.login != github.repository_owner
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPOSITORY: ${{ github.repository }}
+      OWNER: ${{ github.repository_owner }}
+      PULL_REQUEST: ${{ github.event.pull_request.number }}
+      PULL_REQUEST_AUTHOR: ${{ github.event.pull_request.user.login }}
+      PULL_REQUEST_AUTHOR_TYPE: ${{ github.event.pull_request.user.type }}
+      DECLARED_COMMITS: ${{ github.event.pull_request.commits }}
+      BASE_SHA: ${{ github.event.pull_request.base.sha }}
+    steps:
+      - name: Read the checker from the base commit
+        run: |
+          gh api -H "Accept: application/vnd.github.raw" \
+            "repos/${REPOSITORY}/contents/scripts/check_signoff.py?ref=${BASE_SHA}" > "${RUNNER_TEMP}/check_signoff.py"
+      - name: Read the commits of the pull request
+        run: |
+          gh api --paginate --slurp "repos/${REPOSITORY}/pulls/${PULL_REQUEST}/commits?per_page=100" \
+            | python3 -c 'import json,sys; json.dump([c for page in json.load(sys.stdin) for c in page], sys.stdout)' \
+            > "${RUNNER_TEMP}/commits.json"
+      - name: Check that every commit is signed off by its author
+        run: |
+          python3 -I -B "${RUNNER_TEMP}/check_signoff.py" --commits "${RUNNER_TEMP}/commits.json" \
+            --pull-request-author "${PULL_REQUEST_AUTHOR}" --pull-request-author-type "${PULL_REQUEST_AUTHOR_TYPE}" \
+            --owner "${OWNER}" --declared-commits "${DECLARED_COMMITS}"

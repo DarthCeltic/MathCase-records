@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.pdf binary
+*.gz binary
+*.zip binary
+*.drat binary
+*.cnf -text
+SHA256SUMS text eol=lf

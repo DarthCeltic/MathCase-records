@@ -1,0 +1,43 @@
+name: Review a record
+description: Say what you checked in a bundle, what you concluded, and where it is weak.
+title: "Record review · "
+body:
+  - type: input
+    id: bundle
+    attributes:
+      label: Which bundle and commit did you read?
+      description: The bundle folder name and the commit you used.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: What did you check?
+      description: The statement, the file or the claim you examined, and how the recorded inputs relate to the mathematical statement.
+    validations:
+      required: true
+  - type: dropdown
+    id: verdict
+    attributes:
+      label: What did you conclude about that part?
+      options:
+        - It holds as stated.
+        - I found a gap, an overstatement or a counterexample.
+        - I found relevant prior work.
+        - My check was inconclusive.
+    validations:
+      required: true
+  - type: textarea
+    id: reasoning
+    attributes:
+      label: Reasoning or reference
+      description: The argument, counterexample or citation. Say which parts you left open.
+    validations:
+      required: true
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Use of this report
+      options:
+        - label: I offer the text of this report under CC BY 4.0, so that it can be published with attribution to me.
+          required: true
