@@ -1,0 +1,84 @@
+[
+ {
+  "name": "t27_c6_sym",
+  "file": "t27_c6_sym.cnf",
+  "sha256": "536965871ca4f07906db8e4b81ccf8a7a44a8a3772415f95d233803861e92875",
+  "bytes": 12762011,
+  "m": 33,
+  "k": 14,
+  "T": 27,
+  "cycles": [
+   6
+  ],
+  "variables": 175876,
+  "clauses": 648102,
+  "entry_variables": 522,
+  "pinned_units": 0,
+  "expect": "unknown",
+  "note": "T=27, cycles [6], symmetry breaking True",
+  "counts_as_control": false,
+  "variant": "full"
+ },
+ {
+  "name": "t27_c6_nosym",
+  "file": "t27_c6_nosym.cnf",
+  "sha256": "d7b7da65b8ad2048c0cca99bf04a02fac6f820a0e62e1569f8e5df60138b865f",
+  "bytes": 12630228,
+  "m": 33,
+  "k": 14,
+  "T": 27,
+  "cycles": [
+   6
+  ],
+  "variables": 173979,
+  "clauses": 642411,
+  "entry_variables": 522,
+  "pinned_units": 0,
+  "expect": "unknown",
+  "note": "T=27, cycles [6], symmetry breaking False",
+  "counts_as_control": false,
+  "variant": "full"
+ },
+ {
+  "name": "t27_c3-3_sym",
+  "file": "t27_c3-3_sym.cnf",
+  "sha256": "7f15e0cd68ef67e0f62175c35e8e052892f7b7495b3e2778e72a893c6de73abf",
+  "bytes": 12845666,
+  "m": 33,
+  "k": 14,
+  "T": 27,
+  "cycles": [
+   3,
+   3
+  ],
+  "variables": 176887,
+  "clauses": 651915,
+  "entry_variables": 522,
+  "pinned_units": 0,
+  "expect": "unknown",
+  "note": "T=27, cycles [3, 3], symmetry breaking True",
+  "counts_as_control": false,
+  "variant": "full"
+ },
+ {
+  "name": "t27_c3-3_nosym",
+  "file": "t27_c3-3_nosym.cnf",
+  "sha256": "96a2cf00164dabecd626edd621924eb97b17c22883ea742308f6dbbebb9731ea",
+  "bytes": 12701070,
+  "m": 33,
+  "k": 14,
+  "T": 27,
+  "cycles": [
+   3,
+   3
+  ],
+  "variables": 174807,
+  "clauses": 645675,
+  "entry_variables": 522,
+  "pinned_units": 0,
+  "expect": "unknown",
+  "note": "T=27, cycles [3, 3], symmetry breaking False",
+  "counts_as_control": false,
+  "variant": "full"
+ }
+]

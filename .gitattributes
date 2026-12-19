@@ -5,6 +5,7 @@
 *.drat binary
 *.cnf -text
 SHA256SUMS text eol=lf
+bundles/conway-99-t27-orbit-matrix/results/** -text
 bundles/zarankiewicz-k33-lower-bounds/out/** -text
 bundles/zarankiewicz-k33-lower-bounds/runlogs/** -text
 # Sealed output written with CRLF line endings by the program that made it; the bytes are the record.
