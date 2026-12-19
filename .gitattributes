@@ -5,3 +5,6 @@
 *.drat binary
 *.cnf -text
 SHA256SUMS text eol=lf
+# Sealed output written with CRLF line endings by the program that made it; the bytes are the record.
+bundles/catchup-even-totals/results/c_N19-28.txt -text
+bundles/catchup-even-totals/results/b_results.jsonl -text

@@ -1,0 +1,29 @@
+{"n": 0, "control": true, "value": 0, "options": [], "seconds": 0.0, "bytes": 0}
+{"n": 1, "control": true, "value": 1, "options": [1], "seconds": 0.0, "bytes": 100663316}
+{"n": 2, "control": true, "value": 1, "options": [-1, 1], "seconds": 0.0, "bytes": 100663332}
+{"n": 3, "control": true, "value": 0, "options": [0, -1, 0], "seconds": 0.0, "bytes": 100663364}
+{"n": 4, "control": true, "value": 0, "options": [0, 0, -1, -1], "seconds": 0.0, "bytes": 100663434}
+{"n": 5, "control": true, "value": 1, "options": [-1, -1, 1, -1, -1], "seconds": 0.0, "bytes": 100663588}
+{"n": 6, "control": true, "value": 1, "options": [-1, 1, -1, -1, -1, -1], "seconds": 0.0, "bytes": 100663924}
+{"n": 7, "control": true, "value": 0, "options": [0, 0, 0, 0, -1, -1, -1], "seconds": 0.001, "bytes": 100664660}
+{"n": 8, "control": true, "value": 0, "options": [0, 0, 0, 0, 0, 0, 0, 0], "seconds": 0.002, "bytes": 100666276}
+{"n": 9, "control": true, "value": -1, "options": [-1, -1, -1, -1, -1, -1, -1, -1, -1], "seconds": 0.005, "bytes": 100669828}
+{"n": 10, "control": true, "value": -1, "options": [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1], "seconds": 0.01, "bytes": 100677636}
+{"n": 11, "control": true, "value": 0, "options": [0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0], "seconds": 0.024, "bytes": 100694788}
+{"n": 12, "control": true, "value": 0, "options": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "seconds": 0.052, "bytes": 100732420}
+{"n": 13, "control": true, "value": 1, "options": [1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1], "seconds": 0.117, "bytes": 100814852}
+{"n": 14, "control": true, "value": -1, "options": [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1], "seconds": 0.251, "bytes": 100995076}
+{"n": 15, "control": true, "value": 0, "options": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "seconds": 0.533, "bytes": 101388292}
+{"n": 16, "control": true, "value": 0, "options": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "seconds": 1.152, "bytes": 102244356}
+{"n": 17, "control": true, "value": 1, "options": [-1, -1, 1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1], "seconds": 2.554, "bytes": 104103940}
+{"n": 18, "control": true, "value": -1, "options": [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1], "seconds": 6.841, "bytes": 108134404}
+{"n": 19, "control": true, "value": 0, "options": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "seconds": 15.57, "bytes": 116850692}
+{"n": 20, "control": true, "value": 0, "options": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "seconds": 31.522, "bytes": 135659524}
+{"n": 21, "control": false, "even_total": false, "value": 1, "options": [-1, -1, 1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1], "seconds": 70.803, "bytes": 176160772}
+{"n": 22, "control": false, "even_total": false, "value": 1, "options": [-1, 1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1], "seconds": 137.16, "bytes": 263192580}
+{"n": 23, "control": false, "even_total": true, "value": 0, "options": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "seconds": 281.435, "bytes": 449839108}
+{"n": 24, "control": false, "even_total": true, "value": 0, "options": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "seconds": 562.91, "bytes": 849346564}
+{"n": 25, "control": false, "even_total": false, "value": 1, "options": [-1, -1, 1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1], "seconds": 1164.696, "bytes": 1702887428}
+{"event": "stop", "reason": "memory_limit", "next_n": 26, "estimated_bytes": 3590324224}
+{"n": 26, "control": false, "even_total": false, "value": 1, "options": [-1, 1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1], "seconds": 3638.859, "estimated_bytes": 801960896}
+{"event": "stop", "reason": "time_estimate", "next_n": 27, "estimated_seconds": 7557.6}

@@ -1,0 +1,136 @@
+{
+  "job": 6,
+  "N_limit": 20,
+  "method": "dense",
+  "prior_lru_seconds": 440,
+  "results": {
+    "0": {
+      "value": 0,
+      "calls": 0,
+      "even_total": true
+    },
+    "1": {
+      "value": 1,
+      "calls": 1,
+      "even_total": false
+    },
+    "2": {
+      "value": 1,
+      "calls": 3,
+      "even_total": false
+    },
+    "3": {
+      "value": 0,
+      "calls": 11,
+      "even_total": true
+    },
+    "4": {
+      "value": 0,
+      "calls": 26,
+      "even_total": true
+    },
+    "5": {
+      "value": 1,
+      "calls": 53,
+      "even_total": false
+    },
+    "6": {
+      "value": 1,
+      "calls": 126,
+      "even_total": false
+    },
+    "7": {
+      "value": 0,
+      "calls": 575,
+      "even_total": true
+    },
+    "8": {
+      "value": 0,
+      "calls": 1930,
+      "even_total": true
+    },
+    "9": {
+      "value": -1,
+      "calls": 670,
+      "even_total": false
+    },
+    "10": {
+      "value": -1,
+      "calls": 1420,
+      "even_total": false
+    },
+    "11": {
+      "value": 0,
+      "calls": 30961,
+      "even_total": true
+    },
+    "12": {
+      "value": 0,
+      "calls": 76959,
+      "even_total": true
+    },
+    "13": {
+      "value": 1,
+      "calls": 5480,
+      "even_total": false
+    },
+    "14": {
+      "value": -1,
+      "calls": 13681,
+      "even_total": false
+    },
+    "15": {
+      "value": 0,
+      "calls": 1068485,
+      "even_total": true
+    },
+    "16": {
+      "value": 0,
+      "calls": 2528320,
+      "even_total": true
+    },
+    "17": {
+      "value": 1,
+      "calls": 73300,
+      "even_total": false
+    },
+    "18": {
+      "value": -1,
+      "calls": 143516,
+      "even_total": false
+    },
+    "19": {
+      "value": 0,
+      "calls": 31467552,
+      "even_total": true
+    },
+    "20": {
+      "value": 0,
+      "calls": 71963931,
+      "even_total": true
+    }
+  },
+  "controls": {
+    "3": {
+      "value": 0,
+      "first_pick_values": [
+        0,
+        -1,
+        0
+      ]
+    },
+    "4": {
+      "value": 0,
+      "first_pick_values": [
+        0,
+        0,
+        -1,
+        -1
+      ]
+    }
+  },
+  "plain_agreement": "0..10",
+  "seconds": 134.504,
+  "status": "bounded observation",
+  "peak_working_set_bytes": 138264576
+}
