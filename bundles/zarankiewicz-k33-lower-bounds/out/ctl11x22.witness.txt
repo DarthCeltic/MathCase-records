@@ -1,0 +1,1 @@
+flipped (row 0, col 3) 0->1; rows [0, 1, 2] and columns [2, 3, 18] are all ones (rows [0, 1, 2] share columns [2, 3, 18])

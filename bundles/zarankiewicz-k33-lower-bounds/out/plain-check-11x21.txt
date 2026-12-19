@@ -1,0 +1,5 @@
+file=out/m11x21.txt rows=11 cols=21 ones=116 expected_ones=116
+row sums: [11, 10, 10, 10, 10, 11, 11, 11, 11, 11, 10]
+(1) max columns shared by any 3 rows = 2; triples with 3 or more shared = 0
+(2) all-ones 3x3 submatrices found = 0
+RESULT PASS

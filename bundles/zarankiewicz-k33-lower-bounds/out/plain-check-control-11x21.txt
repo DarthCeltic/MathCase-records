@@ -1,0 +1,15 @@
+file=out/ctl11x21.txt rows=11 cols=21 ones=117 expected_ones=117
+row sums: [12, 10, 10, 10, 10, 11, 11, 11, 11, 11, 10]
+(1) max columns shared by any 3 rows = 3; triples with 3 or more shared = 15
+   rows (0, 2, 4) share columns [6, 10, 12]
+   rows (0, 2, 6) share columns [0, 6, 9]
+   rows (0, 2, 7) share columns [0, 6, 10]
+   rows (0, 2, 8) share columns [4, 6, 12]
+   rows (0, 2, 10) share columns [4, 6, 9]
+(2) all-ones 3x3 submatrices found = 15
+   rows (0, 2, 4) cols (6, 10, 12)
+   rows (0, 2, 6) cols (0, 6, 9)
+   rows (0, 2, 7) cols (0, 6, 10)
+   rows (0, 2, 8) cols (4, 6, 12)
+   rows (0, 2, 10) cols (4, 6, 9)
+RESULT FAIL
