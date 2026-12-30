@@ -15,15 +15,19 @@ A proposed clock is a block that would repeat forever from some time onward. Con
 
 Each row rules out eventual repetition with at least that many extra zeros. A single occurrence is allowed. These are sufficient bounds. No optimality, originality for every lemma, or solution of any Rule 30 prize problem is claimed.
 
-## The distinction between the proofs
+## Approved follow-up
 
-[Rule30ReturnRelay.no_eventual_word](https://github.com/DarthCeltic/Rule30PrizeKit/blob/6d3bac9daecb285982aa2596fc9b710b18c8c119/lean/Ruliology/CellularAutomata/Rule30ReturnRelay.lean) compares successive occurrences of the trigger. In one comparison a relation between five cells survives as the interval of agreement shrinks. In the other comparison only one last reading is missing. If the six sites do not fix it, their values lock a pair early enough to recover it.
+The [approved revision of #914](APPROVED-914.md) places `no_eventual_word` and `asymmetric` in `Rule30IgnitionRelay`. The source pin and rebuild commands for that revision are separate from the historical receipts below.
 
-Write `C(j) = min(7j+2, floor((13j+9)/2), floor((82j+87)/13))`. The new sufficient padding is
+## Historical checker evidence
+
+The earlier #914 revision [Rule30ReturnRelay.no_eventual_word](https://github.com/DarthCeltic/Rule30PrizeKit/blob/6d3bac9daecb285982aa2596fc9b710b18c8c119/lean/Ruliology/CellularAutomata/Rule30ReturnRelay.lean) compares successive occurrences of the trigger. In one comparison a relation between five cells survives as the interval of agreement shrinks. In the other comparison only one last reading is missing. If the six sites do not fix it, their values lock a pair early enough to recover it.
+
+Write `C(j) = min(7j+2, floor((13j+9)/2), floor((82j+87)/13))`. The sufficient padding in both revisions of #914 is
 
     min(C(ceil((f+5)/4)) − 4, C(max(3,ceil((f+4)/4))) − 2).
 
-This saves at least two extra zeros over #910 at every length and at least six for multiples of four from eight onward. Both bounds have limiting ratio 41/26. The [partial checker receipt](return-check.json) covers 10 public theorems and 270 replayed constants. It lists no official target and no new axioms.
+This saves at least two extra zeros over #910 at every length and at least six for multiples of four from eight onward. Both bounds have limiting ratio 41/26. The [historical partial checker receipt](return-check.json) covers 10 public theorems and 270 replayed constants. It lists no official target and no new axioms.
 
 [Rule30IgnitionRelay.no_eventual_word](https://github.com/DarthCeltic/Rule30PrizeKit/blob/dc92e5a110e36abbb90cbdfaf5d97b80df1d6008/lean/Ruliology/CellularAutomata/Rule30IgnitionRelay.lean) uses a bound valid for every filler length. Write `j = ceil((f+5)/4)`. The sufficient s is
 
@@ -39,7 +43,7 @@ Each occurrence starts the eastern neighbor black. At the preceding tick that ne
 - [checks.json](checks.json) is an unchanged copy of the [companion receipt](https://github.com/DarthCeltic/rule30-switch-verified/blob/b16af772de5cd6ac67742373d51da40616dcf7dc/prizekit/checks.json). It records 291 theorem statements in six chapters, 1,649 replayed constants, partial checks and kernel replays passing, and no new axioms. These counts measure checked declarations, not independent discoveries.
 - [sources.json](sources.json) pins the relay module, its 27 kit imports, the checker, toolchain and build description, plus the companion verifier and receipt. The 22 kit files named by the companion match those same files at the relay revision. The identity check compares bytes against the hashes, independent of local branch names. It does not check every file in a checkout or run Lean.
 
-## Reproduce the identity check
+## Reproduce the historical identity check
 
 From this bundle directory, with Git and Python 3.11 or later, use clean checkouts with LF endings. Keep the checkouts outside the bundle so its manifest stays valid.
 
@@ -49,6 +53,7 @@ git -c core.autocrlf=false clone https://github.com/DarthCeltic/Rule30PrizeKit.g
 git -C "$work/relay-src" -c core.autocrlf=false checkout --detach dc92e5a110e36abbb90cbdfaf5d97b80df1d6008
 git -c core.autocrlf=false clone https://github.com/DarthCeltic/rule30-switch-verified.git "$work/companion-src"
 git -C "$work/companion-src" -c core.autocrlf=false checkout --detach b16af772de5cd6ac67742373d51da40616dcf7dc
+git -C "$work/relay-src" fetch --no-tags origin 6d3bac9daecb285982aa2596fc9b710b18c8c119
 git -C "$work/relay-src" worktree add --detach "$work/return-src" 6d3bac9daecb285982aa2596fc9b710b18c8c119
 python -I -B replay.py identity --relay "$work/relay-src" --companion "$work/companion-src" --returns "$work/return-src"
 ```
@@ -70,7 +75,7 @@ done
 lake env lean -j1 -s 65536 --run ../Check.lean "$module" --claim partial "$@"
 ```
 
-For #914, use the same shell and toolchain.
+For the archived #914 revision `6d3bac9d`, use the same shell and toolchain. For `98bc54fe`, follow the [approved revision instructions](APPROVED-914.md#rebuild-with-lean-4350).
 
 ```sh
 cd "$work/return-src/lean"
