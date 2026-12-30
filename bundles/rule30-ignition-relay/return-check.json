@@ -1,0 +1,237 @@
+{
+  "claim": "partial",
+  "declared": [
+    {
+      "kind": "def",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.AtCut",
+      "standardAxioms": true
+    },
+    {
+      "kind": "def",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.ExceptionAt",
+      "standardAxioms": true
+    },
+    {
+      "kind": "def",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.Guard",
+      "standardAxioms": true
+    },
+    {
+      "kind": "def",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.Short",
+      "standardAxioms": true
+    },
+    {
+      "kind": "def",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.Trigger",
+      "standardAxioms": true
+    },
+    {
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.asymmetric",
+      "standardAxioms": true
+    },
+    {
+      "kind": "def",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.cost",
+      "standardAxioms": true
+    },
+    {
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.excludeClock",
+      "standardAxioms": true
+    },
+    {
+      "kind": "def",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.gap",
+      "standardAxioms": true
+    },
+    {
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.gap_27",
+      "standardAxioms": true
+    },
+    {
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.guard_step",
+      "standardAxioms": true
+    },
+    {
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.no_eventual_word",
+      "standardAxioms": true
+    },
+    {
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.no_padding_suffix011",
+      "standardAxioms": true
+    },
+    {
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.no_word",
+      "standardAxioms": true
+    },
+    {
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.saving",
+      "standardAxioms": true
+    },
+    {
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.saving_four",
+      "standardAxioms": true
+    },
+    {
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.short_read",
+      "standardAxioms": true
+    },
+    {
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30Realization.seed.eq_1",
+      "standardAxioms": true
+    },
+    {
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.AtCut.eq_1",
+      "standardAxioms": true
+    },
+    {
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.Guard.eq_1",
+      "standardAxioms": true
+    }
+  ],
+  "headlines": [
+    {
+      "axioms": [],
+      "found": true,
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.guard_step",
+      "ok": true,
+      "problems": [],
+      "typeMatches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "found": true,
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.asymmetric",
+      "ok": true,
+      "problems": [],
+      "typeMatches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "found": true,
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.short_read",
+      "ok": true,
+      "problems": [],
+      "typeMatches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "found": true,
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.saving",
+      "ok": true,
+      "problems": [],
+      "typeMatches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "found": true,
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.saving_four",
+      "ok": true,
+      "problems": [],
+      "typeMatches": true
+    },
+    {
+      "axioms": [],
+      "found": true,
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.gap_27",
+      "ok": true,
+      "problems": [],
+      "typeMatches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "found": true,
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.excludeClock",
+      "ok": true,
+      "problems": [],
+      "typeMatches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "found": true,
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.no_eventual_word",
+      "ok": true,
+      "problems": [],
+      "typeMatches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "found": true,
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.no_padding_suffix011",
+      "ok": true,
+      "problems": [],
+      "typeMatches": true
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "found": true,
+      "kind": "theorem",
+      "name": "Ruliology.CellularAutomata.Rule30ReturnRelay.no_word",
+      "ok": true,
+      "problems": [],
+      "typeMatches": true
+    }
+  ],
+  "importsStatements": true,
+  "module": "Ruliology.CellularAutomata.Rule30ReturnRelay",
+  "newAxioms": [],
+  "official": [],
+  "reasons": [],
+  "replay": {
+    "constants": 270,
+    "ok": true
+  },
+  "verdict": "pass",
+  "verifiedTargets": []
+}
